@@ -1,0 +1,120 @@
+/* Dark background overlay */
+.popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.75);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+/* Popup box */
+.popup-box {
+  background: #1a1a1a;
+  padding: 30px;
+  border-radius: 12px;
+  width: 360px;
+  box-shadow: 0 0 25px rgba(138,43,226,0.6);
+  text-align: center;
+  animation: popupFade 0.4s ease;
+}
+
+/* Title */
+.popup-box h3 {
+  color: #a020f0;
+  margin-bottom: 20px;
+}
+
+/* Input fields */
+.popup-box input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 6px;
+  background: #2b2b2b;
+  color: white;
+  outline: none;
+  font-size: 14px;
+}
+
+/* Amount text */
+.popup-box p {
+  color: #ddd;
+  margin: 10px 0;
+}
+
+/* Warning text */
+.popup-box .warning {
+  color: #ff4d4d;
+  font-size: 13px;
+}
+
+/* Buttons */
+.popup-box button {
+  margin-top: 12px;
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  background: linear-gradient(90deg,#8a2be2,#a020f0);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.popup-box button:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+/* Close button */
+.popup-box .close-btn {
+  background: #333;
+  margin-top: 8px;
+}
+
+/* Animation */
+@keyframes popupFade {
+  from {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+.confirm-box{
+  background:#1c1c1c;
+  padding:40px;
+  border-radius:12px;
+  text-align:center;
+  width:300px;
+  box-shadow:0 0 20px rgba(160,32,240,0.6);
+}
+
+.tick{
+  font-size:60px;
+  color:#a020f0;
+}
+
+.confirm-box h2{
+  color:#a020f0;
+}
+
+.confirm-box button{
+  margin-top:20px;
+  padding:10px 25px;
+  border:none;
+  border-radius:6px;
+  background:linear-gradient(90deg,#8a2be2,#a020f0);
+  color:white;
+  font-weight:bold;
+  cursor:pointer;
+}
